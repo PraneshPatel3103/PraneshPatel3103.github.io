@@ -1,0 +1,1 @@
+import{t as e}from"./sendForm.Dmw1bAje.js";var t=document.getElementById(`contact-form`);e(t,e=>({subject:`[${e.get(`topic`)}] from ${e.get(`name`)}${e.get(`company`)?` — `+e.get(`company`):``}`,body:`${e.get(`message`)}\n\n— ${e.get(`name`)} · ${e.get(`email`)}`}));

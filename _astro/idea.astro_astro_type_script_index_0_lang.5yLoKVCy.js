@@ -1,0 +1,2 @@
+import{t as e}from"./sendForm.Dmw1bAje.js";var t=document.getElementById(`idea-form`);e(t,e=>({subject:`[Idea] ${e.get(`title`)} — from ${e.get(`name`)}`,body:[`Idea: ${e.get(`title`)}`,`Type: ${e.get(`kind`)}`,`Stage: ${e.get(`stage`)}`,``,String(e.get(`idea`)),``,`— ${e.get(`name`)} · ${e.get(`email`)}${e.get(`phone`)?` · `+e.get(`phone`):``}`].join(`
+`)}));
